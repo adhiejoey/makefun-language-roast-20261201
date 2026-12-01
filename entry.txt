@@ -1,0 +1,1 @@
+Go went 10 years without generics because its designers heard your 400th copy-pasted if err != nil and called it a feature, not a cry for help.
